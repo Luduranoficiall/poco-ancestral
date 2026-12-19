@@ -30,3 +30,11 @@
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(180, 140, 110, 0.7);
 }
+
+/* Alvos de toque: botoes com area minima de 44px em dispositivos de toque (celular) */
+@media (pointer: coarse) {
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

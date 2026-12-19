@@ -805,6 +805,14 @@ export default function App() {
             descida às sete masmorras do poço.
           </p>
 
+          {/* Como jogar (instrucoes na tela inicial) */}
+          <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed max-w-lg bg-amber-950/50 border border-amber-800/40 rounded-lg px-4 py-3">
+            <strong>Como jogar:</strong> toque nas árvores, pedras e veios da vila para coletar madeira, pedra e ferro.
+            Erga casas em <strong>Construir</strong>, contrate ajuda em <strong>Trabalhadores</strong>, forje equipamentos
+            em <strong>Forja &amp; Refino</strong> e desça às sete masmorras pela aba <strong>Poço</strong> para resgatar o
+            medalhão. O progresso continua mesmo com o jogo fechado.
+          </p>
+
           {/* Difficulty Selector on Title Screen */}
           <div className="flex items-center gap-2 pt-1">
             <span className="text-xs text-stone-400 font-serif">Dificuldade:</span>
@@ -839,7 +847,7 @@ export default function App() {
 
         {/* Flat Control-Hint Line */}
         <div className="relative z-10 text-xs text-amber-600/70 font-mono tracking-wide">
-          Enter / Espaço Iniciar · V Vila · M Masmorra · Esc Pausar
+          Toque nos botões e na vila para jogar · Enter / Espaço Iniciar · V Vila · M Masmorra · Esc Pausar
         </div>
       </div>
     );
